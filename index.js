@@ -67,19 +67,15 @@ class Field {
 
     // TODO: setHat positions the hat along a random x and y position within field array
     // !! TODO: Ensure that that HAT does not sit on field[0][0]
-    setHat() {
-        let x = Math.floor(Math.random() * ROWS);                     // pick a square
-        let y = Math.floor(Math.random() * COLS);
-
-
-        while (x === this.playerRow && y === this.playerCol) {       // is it the player's square?
-            x = Math.floor(Math.random() * ROWS);                   // if yes, try again
-            y = Math.floor(Math.random() * COLS);
-        }
-
-        this.field[x][y] = HAT;                                     // put a hat here
-
+setHat() {
+    let x, y;                                                    // the hat's row and column (no values yet)
+    do {
+        x = Math.floor(Math.random() * ROWS);                   // pick a random row
+        y = Math.floor(Math.random() * COLS);                   // pick a random column
     }
+    while (x === this.playerRow && y === this.playerCol);       // if it's the player's square, pick again
+    this.field[x][y] = HAT;                                     // put the hat on the chosen square
+}
 
     // TODO: printField displays the updated status of the field position
     printField() {
@@ -148,7 +144,7 @@ class Field {
                 break;
 
             default:
-                break;          // any other key: player stays where they are
+                break;                        // any other key: player stays where they are
         }
 
         // if player steps out of field
