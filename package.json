@@ -1,0 +1,22 @@
+{
+  "name": "find-your-hat",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alyrsl-cmd/find-your-hat.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alyrsl-cmd/find-your-hat/issues"
+  },
+  "homepage": "https://github.com/alyrsl-cmd/find-your-hat#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
